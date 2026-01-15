@@ -1,0 +1,29 @@
+   INICIO
+     |
+     v
+Seleccionar palabra aleatoria
+     |
+     v
+Mostrar palabra oculta con "_"
+     |
+     v
+Jugador ingresa letra
+     |
+     v
+¿Letra ya usada?
+  /     \
+Sí       No
+ |        |
+Mensaje   ¿Letra está en palabra?
+          /         \
+        Sí           No
+        |            |
+Actualizar palabra   Restar intento
+        |            |
+        v            v
+¿Palabra completa?   ¿Intentos = 0?
+     |                   |
+   Sí -> GANAR        Sí -> PERDER
+     |
+     v
+   FIN

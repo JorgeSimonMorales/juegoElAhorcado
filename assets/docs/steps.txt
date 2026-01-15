@@ -1,0 +1,67 @@
+JS:
+ Primero, se necesita definir un array con las palabras que el usuario puede adivinar.
+ Luego, crear una función para seleccionar una palabra al azar y otra para detectar 
+ las letras que el usuario ingresa, actualizando el estado del juego según si acertó o no. 
+ También será necesario una función para dibujar el ahorcado en el lienzo conforme se cometan errores.
+ Y finalmente, una vez que el jugador adivine la palabra o pierda, se puede agregar una función 
+ para reiniciar el juego y volver a empezar.
+--------------------------------------------------------------
+GENERAL:
+1. **Definición del objetivo**
+- Crear un juego interactivo en el navegador donde el usuario adivina una palabra oculta.
+- Mostrar los errores con una imagen del ahorcado que cambia progresivamente.
+- Detectar victoria o derrota.
+
+---
+
+2. **Preparación del entorno**
+- Archivos principales:
+  - `index.html` → estructura del juego.
+  - `style.css` → estilos visuales.
+  - `script.js` → lógica del juego.
+- Carpeta de imágenes (`assets/img/`) con las fases del ahorcado (`ahorcado0.jpg` a `ahorcado6.jpg`).
+
+---
+
+3. **Estructura HTML**
+- Se definió:
+  - Un título y encabezado.
+  - Imagen del ahorcado (`<img>`).
+  - Contenedor para la palabra oculta (`<p id="palabraAdivinar">`).
+  - Botón para iniciar el juego (`<button id="jugar">`).
+  - Mensajes de estado (`<p id="mensaje">`).
+  - Teclado de letras con botones (`<div id="letras">`).
+
+---
+
+4. **Lógica en JavaScript**
+- **Variables principales:**
+  - `palabras` → lista de palabras posibles.
+  - `palabraSeleccionada` → palabra actual.
+  - `progreso` → array con guiones bajos y letras acertadas.
+  - `errores` y `maxErrores` → control de fallos.
+
+- **Funciones clave:**
+  - `iniciar()` → selecciona palabra aleatoria, reinicia progreso y errores, habilita botones.
+  - mostrarPalabra -> Renderizar en pantalla la palabra con guiones bajos y las letras ya adivinadas. Permite al jugador ver su progreso
+  - `clickLetra(event)` → comprueba si la letra está en la palabra, actualiza progreso o suma error.
+  - Actualización de la imagen del ahorcado según errores.
+  - Mensajes de victoria o derrota.
+
+---
+
+5. **Interactividad**
+- Cada botón de letra se deshabilita al usarse.
+- Se muestran guiones bajos que se reemplazan por letras correctas.
+- Se cambia la imagen del ahorcado con cada error.
+- Se muestra un mensaje final cuando se gana o se pierde.
+
+---
+
+### 7. **Pruebas y ajustes**
+- Verificar que las palabras se seleccionan correctamente.
+- Comprobar que los errores se cuentan bien y que la imagen cambia.
+- Revisar que los botones se deshabilitan y se reinician al empezar un nuevo juego.
+
+---
+
